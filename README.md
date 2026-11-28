@@ -8,7 +8,6 @@
 <sub>Francisco Beltrão, PR</sub>
  
 </div>
----
  
 ## Sobre mim
  
@@ -26,12 +25,12 @@ Atuo em ERP na CISS, cuidando da qualidade de ponta a ponta: entendo a regra de 
 - **Evolução do processo de qualidade**, transformando cenários de teste em documentação viva do sistema
 ## Em números
  
-| Desde 2022 (valores aproximados) | |
+| Números | Atividades |
 | --- | --- |
-| **~350** | atividades testadas (melhorias, bugs e hotfixes) |
-| **~236** | bugs identificados e documentados durante os testes |
-| **~50** | cenários de CRUD automatizados com Playwright, em ~5 módulos |
-| **100+** | cenários gerados pelo meu agente de IA (em fase de testes de implementação) |
+| **~350** | Atividades testadas (melhorias, bugs e hotfixes) |
+| **~236** | Bugs identificados e documentados durante os testes |
+| **~50** | Cenários de CRUD automatizados com Playwright, em ~5 módulos |
+| **100+** | Cenários gerados pelo meu agente de IA (em fase de testes de implementação) |
  
 ## Projetos
  
@@ -94,8 +93,9 @@ Atuo em ERP na CISS, cuidando da qualidade de ponta a ponta: entendo a regra de 
 ## Em desenvolvimento atual
  
 - Estudando e treinando automação de testes mobile: **Appium** e **Maestro**
-- Estudando **IA aplicada a testes**
+- Explorando Inteligência Artificial aplicada a testes de software, com foco em IA generativa e agentes de IA (IA agêntica).
 - Estudando para a certificação **CTFL** (ISTQB Foundation Level)
+
 ## Contato
  
 Vamos conversar sobre qualidade, automação e IA:
