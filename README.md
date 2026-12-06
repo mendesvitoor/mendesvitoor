@@ -4,8 +4,6 @@
 
 ### Analista de QA Pleno · Testes funcionais e automação · IA aplicada a QA
 
-<br/>
-
 <a href="https://www.linkedin.com/in/mendes-vitor/"><img src="https://img.shields.io/badge/LinkedIn-mendes--vitor-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:vitorjmdec@gmail.com"><img src="https://img.shields.io/badge/E--mail-vitorjmdec@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
 
