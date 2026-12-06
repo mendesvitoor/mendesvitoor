@@ -4,8 +4,6 @@
 
 ### Analista de QA Pleno · Testes funcionais e automação · IA aplicada a QA
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1500&color=58A6FF&center=true&vCenter=true&width=720&height=36&lines=Qualidade+de+ponta+a+ponta+em+sistemas+ERP;Automa%C3%A7%C3%A3o+de+testes+com+Playwright;IA+generativa+e+ag%C3%AAntica+aplicada+a+QA" alt="Qualidade de ponta a ponta em sistemas ERP · Automação de testes com Playwright · IA generativa e agêntica aplicada a QA" />
-
 <br/>
 
 <a href="https://www.linkedin.com/in/mendes-vitor/"><img src="https://img.shields.io/badge/LinkedIn-mendes--vitor-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
