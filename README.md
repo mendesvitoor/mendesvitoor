@@ -48,6 +48,7 @@ Desde 2022, valores aproximados:
 | **Playwright EstoqueLAB** | Projeto de exemplo com Playwright e GitHub Actions. | [Repositório](https://github.com/mendesvitoor/playwright-estoquelab) |
 | **Cypress EstoqueLAB** | Projeto de exemplo com Cypress e GitHub Actions. | [Repositório](https://github.com/mendesvitoor/cypress-estoquelab) |
 | **BDD EstoqueLAB** | Projeto de exemplo aplicando BDD. | [Repositório](https://github.com/mendesvitoor/bdd-estoquelab) |
+| **Testes de API com Postman** | Projeto de exemplo aplicando testes de API. | [Repositório](https://github.com/mendesvitoor/restful-booker-api-tests) |
 
 ## Competências
 
