@@ -67,19 +67,19 @@ Desde 2022, valores aproximados:
 
 ## Formação
 
-- **Engenharia de Software** · UTFPR · 2019–2024
-- **MBA em Gestão da Qualidade de Software** · Anhanguera · concluído em 2025
-- **MBA em Gestão de Produtos** · Anhanguera · concluído em 2024
+- **Engenharia de Software** · Universidade Tecnológica Federal do Paraná (UTFPR) – Campus Dois Vizinhos · 2019–2024 (concluído)
+- **MBA em Gestão da Qualidade de Software** · Anhanguera · 2025 (concluído)
+- **MBA em Gestão de Produtos** · Anhanguera · 2024 (concluído)
 
 ## Em desenvolvimento
 
-- Automação de testes mobile com **Appium** e **Maestro**
+- Automação de testes mobile com Appium e Maestro
 - IA aplicada a testes de software, com foco em IA generativa e agentes de IA (IA agêntica)
-- Certificação **CTFL** (ISTQB Foundation Level)
+- Certificação CTFL (ISTQB Foundation Level)
 
 ## Contato
 
-Vamos conversar sobre qualidade, automação e IA:
+Gosto de conhecer pessoas, compartilhar conhecimentos e trocar experiências. Se quiser conversar, fique à vontade!
 
 - LinkedIn: [linkedin.com/in/mendes-vitor](https://www.linkedin.com/in/mendes-vitor/)
 - E-mail: [vitorjmdec@gmail.com](mailto:vitorjmdec@gmail.com)
